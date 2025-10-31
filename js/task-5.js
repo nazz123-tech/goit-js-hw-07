@@ -9,5 +9,5 @@ const span = document.querySelector(".color")
 
 button.addEventListener("click",(event)=>{
   body.style.backgroundColor = getRandomHexColor();
-  span.textContent=getRandomHexColor();
+  span.textContent=body.style.backgroundColor;
 });
